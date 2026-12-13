@@ -5,8 +5,6 @@
 Yu Zhang · Liuhua Peng · Changliang Zou  
 Accepted at AAAI 2027 · Main Technical Track
 
-A neural operator predicts a solution field, but its errors can vary substantially across inputs and locations. We use physics residuals to estimate how large those errors are likely to be at each query. We then calibrate prediction intervals on held-out trajectories, giving each trajectory equal weight even when the number of queries varies.
-
 ## Guide to the extended paper
 
 | Section | Contents | PDF pages |
